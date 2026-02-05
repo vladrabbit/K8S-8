@@ -16,17 +16,18 @@
 
 - Вывод `kubectl get nodes` до установки
 
-![SCR-1]()
+![SCR-1](https://github.com/vladrabbit/K8S-8/blob/main/SCR/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-02-05%20%D0%B2%2014.42.37.png)
 
 - Инициализация `sudo kubeadm init --pod-network-cidr=192.168.0.0/16`
 
 - Установка официального манифеста
 
-![SCR-2]()
+![SCR-2](https://github.com/vladrabbit/K8S-8/blob/main/SCR/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-02-05%20%D0%B2%2014.44.18.png)
 
 - Вывод `kubectl get pods -n kube-system | grep calico` и `kubectl get nodes` после установки
 
-![SCR-3]()
+![SCR-3](https://github.com/vladrabbit/K8S-8/blob/main/SCR/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA%20%D1%8D%D0%BA%D1%80%D0%B0%D0%BD%D0%B0%202026-02-05%20%D0%B2%2014.46.39.png)
+
 - 
 
 ### Правила приёма работы
